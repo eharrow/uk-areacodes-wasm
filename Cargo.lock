@@ -635,7 +635,7 @@ checksum = "f8c1ae7cc0fdb8b842d65d127cb981574b0d2b249b74d1c7a2986863dc134f71"
 [[package]]
 name = "uk-areacodes"
 version = "0.1.0"
-source = "git+https://github.com/eharrow/uk-areacodes-rust#0b8d0f2f4e7c81b984df0c44efae2a492735847c"
+source = "git+https://github.com/eharrow/uk-areacodes-rust#a87426058310aa051d53d752ccceae22c0555769"
 dependencies = [
  "color-eyre",
  "const_panic",
